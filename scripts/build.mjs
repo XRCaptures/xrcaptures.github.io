@@ -52,7 +52,8 @@ function renderNote(n) {
   const chip =
     n.rung === "signal"
       ? `<span lang="en">Signal · ${esc(n.signal.en)}</span><span lang="es">Señal · ${esc(n.signal.es)}</span>`
-      : `<span lang="en">Rung ${n.rung} · ${esc(RUNGS[n.rung].en)}</span><span lang="es">Escalón ${n.rung} · ${esc(RUNGS[n.rung].es)}</span>`;
+      : `<span lang="en">Rung ${n.rung} · ${esc(RUNGS[n.rung].en)}</span><span lang="es">Escalón ${n.rung} · ${esc(RUNGS[n.rung].es)}</span>` +
+        `<span class="dots" aria-hidden="true">${[1, 2, 3, 4].map((i) => `<i${i <= n.rung ? ' class="on"' : ""}></i>`).join("")}</span>`;
   const row = (dt, key) =>
     `<div><dt>${bi(dt)}</dt>${biBlock("dd", n[key])}</div>`;
   const sources = n.sources
