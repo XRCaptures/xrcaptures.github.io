@@ -1,0 +1,18 @@
+# Dependencias y build
+node_modules/
+dist/
+.cache/
+
+# Secretos y entorno local
+.env
+.env.*
+*.pem
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Claude Code (config local)
+.claude/settings.local.json
