@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-07",
+  "rung": "signal",
+  "signal": {
+    "en": "In use",
+    "es": "En uso"
+  },
+  "title": {
+    "en": "easyJet adds VR to initial training for new pilots and cabin crew",
+    "es": "easyJet suma realidad virtual al entrenamiento inicial de pilotos y tripulación nuevos"
+  },
+  "happened": {
+    "en": "On December 7, easyJet announced VR training built by StaplesVR for new pilots and cabin crew. It went live this month at its London Gatwick and Milan training centres. Pilots practise the pre-flight walkaround of the aircraft, and cabin crew simulate opening and closing aircraft doors. The airline says it adds to in-person training for the roughly 450 new pilots and 1,500 new crew it recruits each year, and plans to expand it in the coming years.",
+    "es": "El 7 de diciembre, easyJet anunció un entrenamiento en realidad virtual, creado por StaplesVR, para pilotos y tripulantes de cabina nuevos. Empezó este mes en sus centros de Londres Gatwick y Milán. Los pilotos practican la inspección previa del avión y la tripulación simula abrir y cerrar las puertas. La aerolínea dice que se suma al entrenamiento presencial de los cerca de 450 pilotos y 1.500 tripulantes que incorpora por año, y que planea ampliarlo en los próximos años."
+  },
+  "sells": {
+    "en": "Training software that runs on a VR headset, supplied by StaplesVR. The announcement does not name the headset or give a cost.",
+    "es": "Software de entrenamiento que funciona en un visor de realidad virtual, provisto por StaplesVR. El comunicado no nombra el visor ni da un costo."
+  },
+  "means": {
+    "en": "A large airline now puts headsets inside the training every new recruit takes, as a complement to in-person training. The announcement gives no results from the training.",
+    "es": "Una gran aerolínea ya pone visores dentro del entrenamiento que toma cada recluta nuevo, como complemento del presencial. El comunicado no da resultados del entrenamiento."
+  },
+  "sources": [
+    {
+      "url": "https://www.easyjet.com/en/news/airline/story/easyjet-launches-immersive-virtual-reality-training-for-pilots-and-cabin-crew-with-industry-first-features",
+      "label": {
+        "en": "easyJet Media Centre, company announcement",
+        "es": "Centro de prensa de easyJet, comunicado de la empresa"
+      }
+    },
+    {
+      "url": "https://uctoday.com/xr-training-is-going-core-who-owns-the-platform-and-the-data",
+      "label": {
+        "en": "UC Today, “XR Training Is Going Core: Who Owns the Platform and the Data?”",
+        "es": "UC Today, “XR Training Is Going Core: Who Owns the Platform and the Data?”"
+      }
+    }
+  ],
+  "short": {
+    "en": "easyJet trains new crews in VR",
+    "es": "easyJet entrena en VR a su tripulación"
+  },
+  "teaser": {
+    "en": "Pilots and cabin crew, at Gatwick and Milan.",
+    "es": "Pilotos y tripulación, en Gatwick y Milán."
+  },
+  "image": {
+    "src": "https://uctoday.com/_next/image?url=https%3A%2F%2Fmedia.uctoday.com%2Farticle-images%2F1797242767505-41007f22-b0a0-41f1-9c0c-ceeb82e87987-Untitled---14-December-2026-at-10.04.49.png&w=828&q=75",
+    "pos": "50% 40%",
+    "credit": {
+      "en": "Image: UC Today",
+      "es": "Imagen: UC Today"
+    }
+  }
+}
