@@ -36,3 +36,21 @@ GitHub Pages sirve el archivo generado tal cual, sin paso de build en el servido
 
 GitHub Pages desde la rama `main` (raíz del repo), sitio de organización.
 Para usar un dominio propio: cambiar `url` en `site.json`, agregar un archivo `CNAME` y rebuild.
+
+## Redactor semanal (GitHub Actions)
+
+`.github/workflows/weekly-notes.yml` corre **solo a mano** (Actions -> "Notas semanales" -> Run workflow).
+Claude (con la skill `.claude/skills/xr-market-analysis`) busca noticias XR, escribe hasta 5 notas en
+`content/notes/` y el workflow abre un **pull request** con las notas y un borrador de LinkedIn.
+Nada se publica hasta mergear. Si no hay notas verificables, no abre PR.
+
+Requisitos (una sola vez):
+1. Secret `CLAUDE_CODE_OAUTH_TOKEN` (de `claude setup-token`, usa el cupo de la suscripción)
+   o `ANTHROPIC_API_KEY` (descomentar la línea en el workflow). Settings -> Secrets and variables -> Actions.
+2. Settings -> Actions -> General -> Workflow permissions: activar
+   "Allow GitHub Actions to create and approve pull requests".
+
+Claude solo puede leer, escribir archivos y buscar en la web (sin terminal). El workflow valida con
+`scripts/build.mjs` y comitea únicamente `content/notes/` e `index.html`.
+Para la corrida semanal automática, descomentar el bloque `schedule`. GitHub desactiva los
+workflows programados tras 60 días sin actividad en el repo.

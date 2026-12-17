@@ -16,3 +16,7 @@ Thumbs.db
 
 # Claude Code (config local)
 .claude/settings.local.json
+
+# Borradores del workflow
+pr-body.md
+pr-final.md
