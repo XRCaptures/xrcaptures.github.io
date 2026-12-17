@@ -18,13 +18,14 @@ function build() {
 build();
 
 let timer;
-for (const p of ["src", "content/notes", "LINKS.json", "site.json"]) {
+for (const p of ["src", "content/notes", "content/snapshots", "LINKS.json", "site.json"]) {
   watch(join(ROOT, p), { recursive: true }, () => { clearTimeout(timer); timer = setTimeout(build, 150); });
 }
 
 createServer(async (req, res) => {
   let path = decodeURIComponent(new URL(req.url, "http://x").pathname);
   if (path.endsWith("/")) path += "index.html";
+  else if (!extname(path)) path += "/index.html";
   const file = normalize(join(ROOT, path));
   if (!file.startsWith(ROOT) || /[\\/](\.git|node_modules)[\\/]/.test(file)) { res.writeHead(403).end(); return; }
   try {

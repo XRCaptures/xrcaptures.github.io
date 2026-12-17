@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="../">
+<title>XR Market Snapshot | XR Captures</title>
+<meta name="description" content="XR Market Snapshot: a monthly read of the XR market, in English and Spanish.">
+<link rel="canonical" href="https://xrcaptures.github.io/snapshots/">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0E0E0E">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="XR Captures">
+<meta property="og:title" content="XR Market Snapshot | XR Captures">
+<meta property="og:description" content="XR Market Snapshot: a monthly read of the XR market, in English and Spanish.">
+<meta property="og:url" content="https://xrcaptures.github.io/snapshots/">
+<meta property="og:image" content="https://xrcaptures.github.io/assets/og.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_LA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: dark stage, wide-tracked caps, one floating clay astronaut; pastel suit colors used only as accents. */
+:root{--bg:#0E0E0E;--surface:#151515;--ink:#DADADA;--mute:#979797;--rule:#2B2B2B;--mint:#9ED8C2;--peach:#F2A68A;--butter:#F1C97B;--font:"Josefin Sans","Avenir Next","Century Gothic",system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.125rem/1.7 var(--font);-webkit-font-smoothing:antialiased}
+body [lang="es"]{display:none}
+html[data-lang="es"] body [lang="es"]{display:revert}
+html[data-lang="es"] body [lang="en"]{display:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--font);text-wrap:balance;margin:0}
+.lab{font:500 .8rem/1.4 var(--font);letter-spacing:.14em;text-transform:uppercase}
+html{scroll-padding-top:88px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+.ed{max-width:1120px;margin:0 auto;padding:clamp(40px,6vw,72px) 20px clamp(56px,8vw,104px)}
+.ed-back{margin:0 0 28px}
+.ed-back a{color:var(--mute);text-decoration:none;border-bottom:1px solid var(--rule)}
+.ed-back a:hover{color:var(--ink);border-bottom-color:var(--ink)}
+.ed-meta{color:var(--mint);margin:0 0 14px}
+.ed h1{font-weight:500;font-size:clamp(1.8rem,4.6vw,3rem);line-height:1.15;letter-spacing:.1em;text-transform:uppercase;margin:0 0 clamp(28px,4vw,44px)}
+.ed h1 .sub{display:block;margin-top:.35em;font-size:.55em;letter-spacing:.14em;color:var(--mute)}
+.ed-body{max-width:68ch}
+.ed-body p{margin:0 0 1.1em}
+.ed-body h2{font-size:1.5rem;font-weight:600;letter-spacing:.02em;line-height:1.25;margin:2.1em 0 .6em;padding-top:.9em;border-top:1px solid var(--rule)}
+.ed-body h3{font-size:1.2rem;font-weight:600;letter-spacing:.02em;margin:1.6em 0 .4em}
+.ed-body ul,.ed-body ol{margin:0 0 1.2em;padding-left:1.3em}
+.ed-body li{margin:0 0 .5em}
+.ed-body a{color:var(--ink);text-underline-offset:3px;text-decoration-color:var(--mint)}
+.ed-body strong{font-weight:600;color:#fff}
+.ed-body blockquote{margin:0 0 1.2em;padding:.2em 0 .2em 1.1em;border-left:1px solid var(--rule);color:var(--mute)}
+.ed-body hr{border:0;border-top:1px solid var(--rule);margin:2em 0}
+.tbl{overflow-x:auto;margin:0 0 1.6em;border:1px solid var(--rule);background:var(--surface)}
+.tbl:focus-visible{outline-offset:2px}
+.tbl table{width:100%;min-width:560px;border-collapse:collapse;font-size:1rem;line-height:1.45}
+.tbl th{font:600 .8rem var(--font);letter-spacing:.12em;text-transform:uppercase;color:var(--peach);text-align:left}
+.tbl th,.tbl td{padding:12px 16px;border-bottom:1px solid var(--rule);vertical-align:top}
+.tbl tr:last-child td{border-bottom:0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.ed-body .srcline{color:var(--mute);font-size:.95rem;line-height:1.55;margin-top:-.4em}
+.ed-body h2{scroll-margin-top:96px}
+.ed-body h3{scroll-margin-top:96px}
+.bars{margin:1.4em 0 2em;padding:22px 24px 20px;background:var(--surface);border:1px solid var(--rule);max-width:68ch}
+.bars figcaption{font-size:1.1rem;font-weight:600;letter-spacing:.01em;line-height:1.35;margin-bottom:18px}
+.bars ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.bars li{display:grid;grid-template-columns:minmax(96px,34%) 1fr 64px;align-items:center;gap:0 14px}
+.bars .bl{font-size:.98rem;line-height:1.3}
+.bars .bt{display:block;height:20px;background:rgba(255,255,255,.06)}
+.bars .bt i{display:block;height:100%;background:#7d828a}
+.bars .bt i.hl{background:var(--mint)}
+.bars .bv{font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+.bars .bnote{margin:16px 0 0;color:var(--mute);font-size:.9rem;line-height:1.5}
+@media (max-width:520px){.bars li{grid-template-columns:1fr 56px;gap:4px 10px}.bars .bl{grid-column:1/-1}.bars .bt{grid-column:1}.bars .bv{grid-column:2}}
+.ed .cta{margin-top:48px}
+.btn{display:inline-block;font:500 .8125rem var(--font);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:14px 22px;border-radius:2px;border:1px solid var(--ink);transition:transform .2s}
+.btn.solid{background:var(--mint);border-color:var(--mint);color:var(--bg);font-weight:700}
+.btn:hover{transform:translateY(-2px)}
+.btn.li{background:#0A66C2;border-color:#0A66C2;color:#fff;border-radius:16px;font-family:"SF Pro Text",Helvetica,Arial,sans-serif;font-size:.9375rem;font-weight:600;letter-spacing:.01em;text-transform:none;min-height:44px;padding:0 26px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.btn.li:hover{background:#004182;border-color:#004182}
+a[aria-disabled="true"]{opacity:.42;cursor:not-allowed}
+.btn[aria-disabled="true"]{border-style:dashed}
+.btn[aria-disabled="true"]:hover{transform:none}
+.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.list li{border-bottom:1px solid var(--rule)}
+.list a{display:block;padding:22px 0;text-decoration:none}
+.list a:hover .t{color:var(--mint)}
+.list .lab{display:block;color:var(--mute);margin-bottom:6px}
+.list .t{font-size:1.35rem;font-weight:600;letter-spacing:.02em;line-height:1.3;transition:color .2s}
+.list .s{display:block;margin-top:6px;color:var(--mute);font-size:1rem;line-height:1.5;max-width:62ch}
+</style>
+</head>
+<body>
+<style>
+.bar{position:sticky;top:0;z-index:20;border-bottom:1px solid var(--rule);background:rgba(14,14,14,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.bar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:14px;padding-bottom:14px}
+.mark{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mark img{width:32px;height:35px;display:block}
+.mark span{font:500 .95rem var(--font);letter-spacing:.24em;text-transform:uppercase}
+.bar nav{display:flex;flex-wrap:wrap;gap:6px 24px}
+.bar nav a{text-decoration:none;color:var(--mute);padding:8px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.bar nav a[aria-current="true"]{color:var(--ink);border-bottom-color:var(--mint)}
+.bar nav a:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--rule);border-radius:999px;overflow:hidden}
+.lang button{font:500 .75rem var(--font);letter-spacing:.14em;background:none;color:var(--mute);border:0;padding:7px 13px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+@media (pointer:coarse){.lang button{min-height:44px;min-width:44px}}
+@media (max-width:760px){
+  .bar .wrap{display:grid;grid-template-columns:1fr auto;gap:0 16px;padding-top:10px;padding-bottom:0}
+  .bar nav{grid-column:1/-1;grid-row:2;flex-wrap:nowrap;overflow-x:auto;gap:0 24px;margin:0 -20px;padding:0 20px;scrollbar-width:none}
+  .bar nav::-webkit-scrollbar{display:none}
+  .bar nav a{white-space:nowrap;padding:12px 0}
+}
+</style>
+<header class="bar">
+  <div class="wrap">
+    <a class="mark" href="#top"><img src="assets/logo.svg" alt=""><span>XR Captures</span></a>
+    <nav class="lab" aria-label="Sections">
+      <a href="#reality"><span lang="en">Reality checks</span><span lang="es">Chequeos de realidad</span></a>
+      <a href="#snapshot">Market Snapshot</a>
+      <a href="#builders"><span lang="en">Built in Latin America</span><span lang="es">Hecho en Latinoamérica</span></a>
+      <a href="#method"><span lang="en">Method</span><span lang="es">Método</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / Idioma">
+      <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
+    </div>
+  </div>
+</header>
+<main id="top">
+<section class="ed"><p class="ed-meta lab"><span lang="en">Monthly · English and Spanish</span><span lang="es">Mensual · Inglés y español</span></p>
+<h1>XR Market Snapshot</h1>
+<ul class="list">
+<li><a href="snapshots/2026-12-xr-market-snapshot/"><span class="lab"><time datetime="2026-12-17"><span lang="en">Monthly · December 2026</span><span lang="es">Mensual · Diciembre de 2026</span></time></span><span class="t"><span lang="en">XR Market Snapshot | December 2026</span><span lang="es">Instantánea del mercado XR | Diciembre de 2026</span></span><span class="s"><span lang="en">Google and Samsung put their first Android XR glasses on sale, Snap started shipping Specs, and the latest tracker data still shows glasses growing while VR headsets shrink.</span><span lang="es">Google y Samsung ponen a la venta sus primeros lentes con Android XR, Snap empezó a enviar los Specs y los últimos datos de rastreadores siguen mostrando a los lentes creciendo mientras los visores de VR se achican.</span></span></a></li>
+</ul>
+<div class="cta"><a class="btn li" href="#" data-link="newsletter"><span lang="en">Subscribe on LinkedIn</span><span lang="es">Suscribirme en LinkedIn</span></a></div></section>
+</main>
+<style>
+footer{border-top:1px solid var(--rule);padding:32px 0 48px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;color:var(--mute);font-size:1rem}
+footer img{width:26px;height:28px;display:block}
+footer .brand{display:flex;align-items:center;gap:14px}
+footer a{color:var(--ink)}
+footer .links{display:flex;gap:22px}
+</style>
+<footer>
+  <div class="wrap">
+    <span class="brand"><img src="assets/logo.svg" alt=""><span lang="en">Independent, bilingual, from Latin America.</span><span lang="es">Independiente, bilingüe, desde Latinoamérica.</span></span>
+    <span class="links lab"><a href="#" data-link="linkedin">LinkedIn</a><a href="#" data-link="newsletter">Newsletter</a></span>
+  </div>
+</footer>
+<script>
+(function(){
+  /* Edit LINKS.json (not this file). Empty values keep the link inactive. */
+  var LINKS={"linkedin":"","newsletter":"https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7519508716455432192","suggest":""};
+  var root=document.documentElement;
+  function setLang(l){
+    root.setAttribute("data-lang",l);root.setAttribute("lang",l);
+    document.querySelectorAll("[data-set-lang]").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-set-lang")===l?"true":"false");});
+    try{localStorage.setItem("xrc-lang",l);}catch(e){}
+    document.querySelectorAll("[data-soon]").forEach(function(a){a.title=l==="es"?"Próximamente":"Coming soon";});
+  }
+  var saved=null;
+  try{saved=localStorage.getItem("xrc-lang");}catch(e){}
+  setLang(saved||((navigator.language||"en").slice(0,2)==="es"?"es":"en"));
+  document.querySelectorAll("[data-set-lang]").forEach(function(b){b.addEventListener("click",function(){setLang(b.getAttribute("data-set-lang"));});});
+  document.querySelectorAll("[data-link]").forEach(function(a){
+    var u=LINKS[a.getAttribute("data-link")];
+    if(u){a.href=u;a.rel="noopener noreferrer";a.target="_blank";}else{
+      a.removeAttribute("href");a.setAttribute("aria-disabled","true");a.setAttribute("tabindex","-1");a.setAttribute("data-soon","");
+      a.title=root.getAttribute("lang")==="es"?"Próximamente":"Coming soon";
+    }
+  });
+  var navLinks=[].slice.call(document.querySelectorAll('.bar nav a[href^="#"]'));
+  if("IntersectionObserver" in window){
+    var map={};
+    navLinks.forEach(function(a){var s=document.querySelector(a.getAttribute("href"));if(s&&s.id)map[s.id]=a;});
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting){navLinks.forEach(function(l){l.removeAttribute("aria-current");});map[e.target.id].setAttribute("aria-current","true");}
+    });},{rootMargin:"-45% 0px -50% 0px"});
+    Object.keys(map).forEach(function(id){io.observe(document.getElementById(id));});
+  }
+})();
+</script>
+</body>
+</html>
