@@ -20,4 +20,4 @@ o serví la carpeta con `npx serve .`.
 
 ## Publicación
 
-GitHub Pages desde la rama `main` (raíz del repo).
+GitHub Pages desde la rama `main` (raíz del repo), en https://xrcaptures.github.io/ (sitio de organización).
