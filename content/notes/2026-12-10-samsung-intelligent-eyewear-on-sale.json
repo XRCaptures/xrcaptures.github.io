@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-10",
+  "rung": 3,
+  "title": {
+    "en": "Samsung’s Intelligent Eyewear goes on sale in the US, from $395",
+    "es": "Los anteojos Intelligent Eyewear de Samsung salen a la venta en EE.UU., desde US$395"
+  },
+  "happened": {
+    "en": "Samsung’s Intelligent Eyewear, made with Gentle Monster and Warby Parker, became available for purchase on December 10, after preorders opened on November 12. Warby Parker frames start at $395 and Gentle Monster frames run from $449 to $489.",
+    "es": "Intelligent Eyewear, los anteojos de Samsung hechos con Gentle Monster y Warby Parker, se pudieron comprar desde el 10 de diciembre, tras abrirse la preventa el 12 de noviembre. Los de Warby Parker arrancan en US$395 y los de Gentle Monster van de US$449 a US$489."
+  },
+  "sells": {
+    "en": "Frames with a camera, speakers and microphones that work with Gemini. They have no display, so this is an assistant you wear, not augmented reality in the lens.",
+    "es": "Armazones con cámara, parlantes y micrófonos que funcionan con Gemini. No tienen pantalla: es un asistente que se lleva puesto, no realidad aumentada en el lente."
+  },
+  "means": {
+    "en": "On sale means buyable, not bought. Samsung’s announcement gives no sales figures.",
+    "es": "A la venta quiere decir que se puede comprar, no que se compró. El comunicado de Samsung no da cifras de ventas."
+  },
+  "sources": [
+    {
+      "url": "https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world/",
+      "label": {
+        "en": "Samsung Newsroom US, company announcement",
+        "es": "Samsung Newsroom EE.UU., comunicado de la empresa"
+      }
+    },
+    {
+      "url": "https://9to5google.com/2026/11/05/android-xr-glasses-pre-order/",
+      "label": {
+        "en": "9to5Google, “First Android XR glasses go on pre-order November 12”",
+        "es": "9to5Google, “First Android XR glasses go on pre-order November 12”"
+      }
+    }
+  ],
+  "short": {
+    "en": "Samsung now sells its glasses",
+    "es": "Samsung ya vende sus anteojos"
+  },
+  "teaser": {
+    "en": "From $395, with a camera and no display.",
+    "es": "Desde US$395, con cámara y sin pantalla."
+  },
+  "image": {
+    "src": "https://img.us.news.samsung.com/us/wp-content/uploads/2026/11/11171403/jinjugentle-717x630.png",
+    "pos": "50% 38%",
+    "credit": {
+      "en": "Image: Samsung Newsroom",
+      "es": "Imagen: Samsung Newsroom"
+    }
+  }
+}

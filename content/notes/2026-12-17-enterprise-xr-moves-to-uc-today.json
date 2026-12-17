@@ -1,7 +1,10 @@
 {
   "date": "2026-12-17",
   "rung": "signal",
-  "signal": { "en": "Consolidation", "es": "Consolidación" },
+  "signal": {
+    "en": "Consolidation",
+    "es": "Consolidación"
+  },
   "title": {
     "en": "Enterprise XR coverage moves into a workplace-tech publication",
     "es": "La cobertura de XR empresarial pasa a una publicación de tecnología laboral"
@@ -26,5 +29,21 @@
         "es": "UC Today, comunicado de la empresa"
       }
     }
-  ]
+  ],
+  "short": {
+    "en": "Enterprise XR now lives at UC Today",
+    "es": "El XR de empresas, ahora en UC Today"
+  },
+  "teaser": {
+    "en": "XR Today folds into its sister site.",
+    "es": "XR Today se integra a su sitio hermano."
+  },
+  "image": {
+    "src": "https://media.uctoday.com/article-images/uc-today-to-cover-xr.png",
+    "pos": "50% 50%",
+    "credit": {
+      "en": "Image: UC Today",
+      "es": "Imagen: UC Today"
+    }
+  }
 }

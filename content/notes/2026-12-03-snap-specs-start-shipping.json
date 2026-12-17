@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-03",
+  "rung": 3,
+  "title": {
+    "en": "Snap starts shipping Specs at $2,195",
+    "es": "Snap empieza a enviar los Specs a US$2.195"
+  },
+  "happened": {
+    "en": "Snap says its Specs AR glasses began shipping on December 3 to people who preordered on SPECS.com, starting with the 52 mm size. The price is $2,195 in the US, £1,995 in the UK and €2,295 in France. A limited number were also sold the same day at a pop-up store in Los Angeles.",
+    "es": "Snap informa que sus anteojos de realidad aumentada Specs empezaron a enviarse el 3 de diciembre a quienes los reservaron en SPECS.com, primero en el tamaño de 52 mm. El precio es US$2.195 en EE.UU., £1.995 en Reino Unido y €2.295 en Francia. También se vendió una cantidad limitada ese mismo día en una tienda temporal de Los Ángeles."
+  },
+  "sells": {
+    "en": "Standalone AR glasses for consumers, delivered so far only to preorder customers. New online orders are expected to ship in early 2027.",
+    "es": "Anteojos de realidad aumentada autónomos para consumidores, entregados por ahora solo a quienes reservaron. Los pedidos nuevos por internet saldrían a principios de 2027."
+  },
+  "means": {
+    "en": "The first deliveries are not the same as demand. Snap’s announcement does not say how many preorders it has.",
+    "es": "Las primeras entregas no son lo mismo que la demanda. El comunicado de Snap no dice cuántas reservas tiene."
+  },
+  "sources": [
+    {
+      "url": "https://newsroom.snap.com/specs-start-shipping-today",
+      "label": {
+        "en": "Snap Newsroom, company announcement",
+        "es": "Sala de prensa de Snap, comunicado de la empresa"
+      }
+    },
+    {
+      "url": "https://roadtovr.com/specs-ar-glasses-shipping-date-us-uk-france-2027",
+      "label": {
+        "en": "Road to VR, “SPECS AR Glasses Now Shipping in the US”",
+        "es": "Road to VR, “SPECS AR Glasses Now Shipping in the US”"
+      }
+    }
+  ],
+  "short": {
+    "en": "Snap is shipping Specs",
+    "es": "Snap ya envía los Specs"
+  },
+  "teaser": {
+    "en": "$2,195, and only for people who preordered.",
+    "es": "US$2.195, y solo para quienes reservaron."
+  },
+  "image": {
+    "src": "https://images.ctfassets.net/o1znirz7lzo4/6arm6HG0OThZzs3V8D3Ask/b56dc84a2b51a131d63a13ce35a22f5d/SPECS_CORE_267693.jpg?q=70&w=900",
+    "pos": "50% 50%",
+    "credit": {
+      "en": "Image: Snap Newsroom",
+      "es": "Imagen: sala de prensa de Snap"
+    }
+  }
+}

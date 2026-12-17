@@ -1,13 +1,19 @@
 """Recorta cada astronauta de la hoja (fondo oscuro) a WebP con transparencia.
-Uso (necesita numpy, scipy y pillow):  python scripts/cutout_astronauts.py
-Entrada: assets/creame_versiones_de_este_astronauta_18a0a961.jpg  ->  Salida: assets/astronauts/astronaut-N.webp
+Uso (necesita numpy, scipy y pillow):
+  python scripts/cutout_astronauts.py [hoja.jpg] [primer_numero]
+  Sin argumentos: usa la primera hoja y numera desde 1.
+Ejemplo (segunda hoja, sigue desde el 6):
+  python scripts/cutout_astronauts.py assets/Crear_versiones_de_astronauta_3D_c36aea79.jpg 6
+Salida: assets/astronauts/astronaut-N.webp. Las estrellas y planetas sueltos quedan afuera: solo se conservan los personajes.
 """
 import os
+import sys
 import numpy as np
 from PIL import Image
 from scipy import ndimage as ndi
 
-SRC = "assets/creame_versiones_de_este_astronauta_18a0a961.jpg"
+SRC = sys.argv[1] if len(sys.argv) > 1 else "assets/creame_versiones_de_este_astronauta_18a0a961.jpg"
+START = int(sys.argv[2]) if len(sys.argv) > 2 else 1
 OUT = "assets/astronauts"
 SIZE = 900          # lienzo cuadrado: el layout no cambia entre variantes
 FILL = 0.92         # cuánto del lienzo ocupa el personaje
@@ -30,7 +36,7 @@ objs = ndi.find_objects(lab)
 keep = sorted([(o[1].start, i + 1, o) for i, (s, o) in enumerate(zip(sizes, objs)) if s > 30000])
 print(len(keep), "astronautas")
 
-for k, (_, idx, o) in enumerate(keep, 1):
+for k, (_, idx, o) in enumerate(keep, START):
     pad = 12
     y0, y1 = max(o[0].start - pad, 0), min(o[0].stop + pad, mask.shape[0])
     x0, x1 = max(o[1].start - pad, 0), min(o[1].stop + pad, mask.shape[1])

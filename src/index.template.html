@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" data-lang="en">
 <head>
+<script>document.documentElement.classList.add("js");if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("mo");</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{SITE_NAME}}</title>
@@ -24,13 +25,13 @@
 <meta name="twitter:title" content="{{SITE_NAME}} · XR without the hype / XR, sin humo">
 <meta name="twitter:description" content="{{DESC_EN}}">
 <meta name="twitter:image" content="{{SITE_URL}}/assets/og.png">
-<meta name="claude:search" content="Bilingual English and Spanish editorial site about the XR market (virtual, augmented and mixed reality), written from Latin America. Dark page with wide-tracked uppercase type, a floating clay-style astronaut and a camera-lens logo. Includes a reality ladder for judging product claims, sample reality-check notes with linked sources, a monthly market snapshot and a section profiling XR builders in Latin America.">
+<meta name="claude:search" content="Bilingual English and Spanish editorial site about the XR market (virtual, augmented and mixed reality), written from Latin America. Dark page with wide-tracked uppercase type, a floating clay-style astronaut and a camera-lens logo. Includes a reality ladder for judging product claims, short XR news notes with linked sources, a monthly market snapshot and a section profiling XR builders in Latin America.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&family=Russo+One&display=swap" rel="stylesheet">
 <style>
 /* Layout idea: dark stage, wide-tracked caps, one floating clay astronaut; pastel suit colors used only as accents. */
-:root{--bg:#0E0E0E;--surface:#151515;--ink:#DADADA;--mute:#979797;--rule:#2B2B2B;--mint:#9ED8C2;--peach:#F2A68A;--butter:#F1C97B;--font:"Josefin Sans","Avenir Next","Century Gothic",system-ui,sans-serif;color-scheme:dark}
+:root{--ease:cubic-bezier(.16,1,.3,1);--bg:#0E0E0E;--surface:#151515;--ink:#DADADA;--mute:#979797;--rule:#2B2B2B;--mint:#9ED8C2;--peach:#F2A68A;--butter:#F1C97B;--font:"Josefin Sans","Avenir Next","Century Gothic",system-ui,sans-serif;color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.125rem/1.7 var(--font);-webkit-font-smoothing:antialiased}
 body [lang="es"]{display:none}
@@ -49,6 +50,7 @@ html{scroll-padding-top:88px;scroll-behavior:smooth}
 
 <style>
 .bar{position:sticky;top:0;z-index:20;border-bottom:1px solid var(--rule);background:rgba(14,14,14,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.bar::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--mint);transform:scaleX(var(--p,0));transform-origin:0 50%}
 .bar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:14px;padding-bottom:14px}
 .mark{display:flex;align-items:center;gap:12px;text-decoration:none}
 .mark img{width:32px;height:35px;display:block}
@@ -72,7 +74,7 @@ html{scroll-padding-top:88px;scroll-behavior:smooth}
   <div class="wrap">
     <a class="mark" href="#top"><img src="assets/logo.svg" alt=""><span>XR Captures</span></a>
     <nav class="lab" aria-label="Sections">
-      <a href="#reality"><span lang="en">Reality checks</span><span lang="es">Chequeos de realidad</span></a>
+      <a href="#news"><span lang="en">What’s new</span><span lang="es">Novedades</span></a>
       <a href="#snapshot">Market Snapshot</a>
       <a href="#builders"><span lang="en">Built in Latin America</span><span lang="es">Hecho en Latinoamérica</span></a>
       <a href="#method"><span lang="en">Method</span><span lang="es">Método</span></a>
@@ -87,7 +89,6 @@ html{scroll-padding-top:88px;scroll-behavior:smooth}
 <style>
 .hero{padding:clamp(36px,6vw,72px) 0 clamp(32px,5vw,56px)}
 .hero-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px 16px;align-items:center}
-.eyebrow{display:inline-block;min-width:min(310px,100%);padding-bottom:10px;border-bottom:3px solid var(--ink);margin:0 0 clamp(36px,7vw,84px)}
 .hero h1{font-weight:500;font-size:clamp(2.6rem,6.6vw,5.75rem);line-height:1.04;letter-spacing:.17em;text-transform:uppercase}
 .tag{margin:clamp(20px,3vw,36px) 0 0;font-weight:400;font-size:clamp(1.05rem,2vw,1.45rem);letter-spacing:.12em;text-transform:uppercase;line-height:1.5}
 .haze{font-weight:700;color:var(--mint);filter:blur(1.1px)}
@@ -96,12 +97,18 @@ html{scroll-padding-top:88px;scroll-behavior:smooth}
 .btn{display:inline-block;font:500 .8125rem var(--font);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:14px 22px;border-radius:2px;border:1px solid var(--ink);transition:transform .2s}
 .btn.solid{background:var(--mint);border-color:var(--mint);color:var(--bg);font-weight:700}
 .btn:hover{transform:translateY(-2px)}
-.btn.li{background:#0A66C2;border-color:#0A66C2;color:#fff;border-radius:16px;font-family:"SF Pro Text",Helvetica,Arial,sans-serif;font-size:.9375rem;font-weight:600;letter-spacing:.01em;text-transform:none;min-height:44px;padding:0 26px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
-.btn.li:hover{background:#004182;border-color:#004182}
+.btn.li{display:inline-flex;align-items:center;gap:10px;background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.li svg{flex:none;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.btn.li:hover{background:var(--ink);color:var(--bg)}
+.btn.li:hover svg{transform:translate(3px,-3px)}
 a[aria-disabled="true"]{opacity:.42;cursor:not-allowed}
 .btn[aria-disabled="true"]:hover{transform:none}
 .btn[aria-disabled="true"]{border-style:dashed}
 .astro{width:100%;max-width:520px;height:auto;justify-self:end;display:block;animation:drift 8s ease-in-out infinite alternate}
+@keyframes rise{from{opacity:0;transform:translateY(18px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+.mo .hero h1,.mo .hero .tag,.mo .hero .lede,.mo .hero .cta{animation:rise .95s var(--ease) both}
+.mo .hero .tag{animation-delay:.12s}.mo .hero .lede{animation-delay:.2s}.mo .hero .cta{animation-delay:.3s}
+
 @keyframes drift{from{transform:translateY(-8px) rotate(-1.5deg)}to{transform:translateY(10px) rotate(1.2deg)}}
 .ladder{list-style:none;margin:clamp(56px,7vw,88px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end}
 .step{position:relative;min-height:var(--h);padding:16px 18px 22px;border-top:2px solid var(--rule);border-left:1px solid var(--rule)}
@@ -110,6 +117,9 @@ a[aria-disabled="true"]{opacity:.42;cursor:not-allowed}
 .step:nth-child(3){--h:234px}
 .step:nth-child(4){--h:276px}
 .step.ev{border-top-color:var(--mint)}
+.mo .ladder .step{transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--si,0)*120ms)}
+.mo .ladder:not(.in) .step{opacity:0;transform:translateY(28px)}
+.step:nth-child(2){--si:1}.step:nth-child(3){--si:2}.step:nth-child(4){--si:3}
 .zlab{position:absolute;bottom:calc(100% + 12px);left:18px;width:calc(100% - 18px);color:var(--mute)}
 .step:nth-child(1) .zlab{left:0;width:100%}
 .step.ev .zlab{color:var(--mint)}
@@ -127,7 +137,6 @@ a[aria-disabled="true"]{opacity:.42;cursor:not-allowed}
   .step:nth-child(even) .zlab{left:16px}
   .step .rname{font-size:1.05rem;letter-spacing:.06em}
   .step p[lang]{font-size:.95rem}
-  .segs li{padding:14px 0}
 }
 @media (max-width:480px){.astro{max-width:260px}}
 </style>
@@ -136,14 +145,13 @@ a[aria-disabled="true"]{opacity:.42;cursor:not-allowed}
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <p class="eyebrow lab"><span lang="en">Independent XR market analysis</span><span lang="es">Análisis independiente del mercado XR</span></p>
         <h1>XR Captures</h1>
         <p class="tag"><span lang="en">XR without the <span class="haze">hype.</span></span><span lang="es">XR, sin <span class="haze">humo.</span></span></p>
-        <p class="lede" lang="en">Written from Latin America for readers everywhere. We check what actually ships, who pays for it, and what is still a slide.</p>
-        <p class="lede" lang="es">Escrito desde Latinoamérica para lectores de todo el mundo. Revisamos qué se vende de verdad, quién lo paga y qué sigue siendo una diapositiva.</p>
+        <p class="lede" lang="en">XR market news, with the math done. From Latin America, in English and Spanish, and with one standing question: is this selling yet, or is it still a slide?</p>
+        <p class="lede" lang="es">Las noticias del mercado XR, con las cuentas hechas. Desde Latinoamérica, en español e inglés, y con una pregunta fija: ¿esto ya se vende o sigue siendo una diapositiva?</p>
         <div class="cta">
           <a class="btn solid" href="#snapshot"><span lang="en">Read the Snapshot</span><span lang="es">Leer el Snapshot</span></a>
-          <a class="btn li" href="#" data-link="newsletter"><span lang="en">Subscribe</span><span lang="es">Suscribirme</span></a>
+          <a class="btn li" href="#" data-link="newsletter"><span lang="en">Subscribe</span><span lang="es">Suscribirme</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
         </div>
       </div>
       <img class="astro" id="astro" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="900" height="900" alt="">
@@ -161,7 +169,7 @@ a[aria-disabled="true"]{opacity:.42;cursor:not-allowed}
       <noscript><img class="astro" src="{{ASTRONAUT_FALLBACK}}" width="900" height="900" alt=""></noscript>
     </div>
 
-    <ol class="ladder" aria-label="Reality ladder">
+    <ol class="ladder" aria-label="Reality ladder" data-reveal>
       <li class="step">
         <span class="lab zlab"><span lang="en">Headline territory</span><span lang="es">Territorio de titulares</span></span>
         <span class="n">01</span>
@@ -193,104 +201,183 @@ a[aria-disabled="true"]{opacity:.42;cursor:not-allowed}
 .sec-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;margin-bottom:36px}
 .sec-head h2{font-size:clamp(1.5rem,3.6vw,2.4rem);font-weight:500;letter-spacing:.14em;text-transform:uppercase;line-height:1.15}
 .sec-head .lab{color:var(--mute)}
-.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
-.note{background:var(--surface);border:1px solid var(--rule);border-top-color:var(--ink);padding:24px 26px 26px;min-width:0}
-.chip{display:inline-block;font:600 .75rem var(--font);letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border:1px solid var(--mint);color:var(--mint);border-radius:2px}
-.note h3{font-size:1.5rem;font-weight:600;letter-spacing:.01em;line-height:1.25;margin:16px 0 20px}
-.note dl{margin:0;display:grid;gap:16px}
-.note dt{font:600 .8rem var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--peach);margin-bottom:2px}
-.note dd{margin:0;max-width:62ch}
+.tone-mint{--tone:var(--mint)}.tone-peach{--tone:var(--peach)}.tone-butter{--tone:var(--butter)}.tone-ink{--tone:var(--ink)}
+.chip{display:inline-block;font:600 .75rem var(--font);letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border:1px solid var(--tone,var(--mint));color:var(--tone,var(--mint));border-radius:2px}
 .dots{display:inline-flex;gap:4px;margin-left:10px;vertical-align:middle}
-.dots i{width:7px;height:7px;border-radius:50%;border:1px solid var(--mint)}
-.dots i.on{background:var(--mint)}
+.dots i{width:7px;height:7px;border-radius:50%;border:1px solid currentColor}
+.dots i.on{background:currentColor}
+.sh-r{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.car-ctl{display:flex;gap:8px}
+.car-ctl[hidden]{display:none}
+.car-btn{width:46px;height:46px;display:grid;place-items:center;background:transparent;border:1px solid var(--rule);color:var(--ink);cursor:pointer;border-radius:2px;transition:border-color .2s,color .2s}
+.car-btn:hover:not(:disabled){border-color:var(--mint);color:var(--mint)}
+.car-btn:disabled{opacity:.3;cursor:default}
+.car-btn:focus-visible,.car-track:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+@property --fl{syntax:"<length>";inherits:true;initial-value:0px}
+@property --fr{syntax:"<length>";inherits:true;initial-value:0px}
+.car-prog{display:block;height:2px;background:var(--rule);margin:0 0 26px;position:relative;overflow:hidden}
+.car-prog[hidden]{display:none}
+.car-prog i{position:absolute;inset:0;background:var(--mint);transform:scaleX(var(--cp,.3));transform-origin:0 50%;transition:transform .25s var(--ease)}
+.car-track{--fl:64px;--fr:64px;display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;align-items:stretch;padding:2px calc((100% - 1120px)/2 + 20px) 18px;scroll-padding-inline:calc((100% - 1120px)/2 + 20px);scrollbar-width:none;overscroll-behavior-x:contain;transition:--fl .4s var(--ease),--fr .4s var(--ease);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%)}
+.car-track::-webkit-scrollbar{display:none}
+.car-track.is-start{--fl:0px}
+.car-track.is-end{--fr:0px}
+@media (max-width:1160px){.car-track{padding-inline:20px;scroll-padding-inline:20px}}
+/* en pantallas anchas, tres tarjetas ocupan justo el ancho del contenido (1080px) y quedan centradas; con más de tres, la cuarta asoma */
+@media (min-width:1161px){.car-track .note{flex:0 0 344px}}
+@media (prefers-reduced-motion:no-preference){.car-track{scroll-behavior:smooth}}
+.note{flex:0 0 min(430px,86%);scroll-snap-align:start;background:var(--surface);border:1px solid var(--rule);min-width:0}
+.cover{position:relative;aspect-ratio:16/10;background:#1b1b1b;overflow:hidden}
+.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease),scale 1.3s var(--ease)}
+.note:hover .photo{transform:scale(1.05)}
+.mo .car-track .note{transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--ci,0)*100ms)}
+.mo .car-track:not(.in) .note{opacity:0;transform:translateX(44px)}
+.note:nth-child(2){--ci:1}.note:nth-child(3){--ci:2}.note:nth-child(4){--ci:3}.note:nth-child(n+5){--ci:4}
+.cover .chip{position:absolute;left:14px;top:14px;z-index:1;background:rgba(14,14,14,.82)}
+.credit{position:absolute;right:10px;bottom:10px;z-index:1;background:rgba(14,14,14,.82);color:var(--ink);font:400 .8rem/1.1 var(--font);letter-spacing:.03em;padding:6px 9px;border-radius:2px}
+.note .body{padding:20px 22px 20px}
+.note h3{font-size:1.45rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;line-height:1.2;margin:0 0 10px;text-wrap:balance}
+.teaser{font-size:1.2rem;line-height:1.4;margin:0 0 14px;color:var(--ink)}
+.note .src{margin:0 0 4px;font-size:.85rem}
+.more summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:10px;min-height:44px;font:600 .8rem var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--mint)}
+.more summary::-webkit-details-marker{display:none}
+.more summary::after{content:"+";font-size:1.2rem;line-height:1}
+.more[open] summary::after{content:"\2013"}
+.more summary:hover{color:var(--ink)}
+.more summary:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+.more dl{margin:6px 0 0;display:grid;gap:14px}
+.more dt{font:600 .8rem var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--peach);margin-bottom:2px}
+.more dd{margin:0;line-height:1.55;max-width:62ch}
+.more .also{margin:16px 0 0}
+.more h4.full{font-size:1rem;font-weight:600;line-height:1.3;margin:10px 0 14px;color:var(--mute)}
 .src{margin:22px 0 0;font:400 .9rem var(--font);letter-spacing:.04em;color:var(--mute)}
 .src a{color:var(--ink)}
 </style>
-<section class="sec" id="reality">
+<section class="sec" id="news" aria-labelledby="news-h">
   <div class="wrap">
     <div class="sec-head">
-      <h2><span lang="en">Reality checks</span><span lang="es">Chequeos de realidad</span></h2>
-      <span class="lab"><span lang="en">Format preview, built from real sources</span><span lang="es">Vista previa del formato, con fuentes reales</span></span>
+      <h2 id="news-h"><span lang="en">What’s new</span><span lang="es">Novedades</span></h2>
+      <div class="sh-r">
+        <span class="lab"><span lang="en">Loose XR news, with the source linked</span><span lang="es">Noticias sueltas de XR, con la fuente enlazada</span></span>
+        <div class="car-ctl">
+          <button type="button" class="car-btn" data-car="prev"><span class="sr"><span lang="en">Previous</span><span lang="es">Anterior</span></span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="car-btn" data-car="next"><span class="sr"><span lang="en">Next</span><span lang="es">Siguiente</span></span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
     </div>
-    <div class="notes">
+    <span class="car-prog" aria-hidden="true" hidden><i></i></span>
+  </div>
+  <div class="car-track" tabindex="0" role="region" aria-labelledby="news-h" data-reveal>
 {{NOTES}}
-    </div>
   </div>
 </section>
 
 <style>
-.snap{background:var(--surface)}
-.snap-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px 64px;align-items:start}
+.snap{--k1:#CB562A;--k2:#2B8397;--k3:#4A9FA4;--k4:#5FADAD;--k5:#EFE5C2;--k6:#EFA03B;--k7:#C63E26;--k8:#A41C28;--slate:#1B1F22;--topH:clamp(64px,9vw,128px);--floorH:var(--topH);position:relative;overflow:clip;background:var(--slate);padding:calc(var(--topH) + clamp(28px,4vw,48px)) 0 calc(var(--floorH) + clamp(36px,5vw,64px));border-top:0}
+.snap-top{position:absolute;top:0;left:50%;width:calc(275px * var(--fs,1));height:var(--topH);transform:translateX(-50%);display:block}
+.tb{transform-box:fill-box;transform-origin:50% 0}
+.snap-head{text-align:center}
+.snap h2{font:400 clamp(2.3rem,7.6vw,5.6rem)/1 "Russo One",var(--font);letter-spacing:.005em;text-transform:uppercase;color:#fff;margin:0;text-wrap:balance}
+.snap .by{margin:clamp(10px,1.4vw,16px) 0 0;font:400 clamp(.85rem,1.6vw,1.2rem)/1 var(--font);letter-spacing:.38em;text-transform:uppercase;color:#fff;max-width:none;padding-left:.38em}
+.snap-body{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px clamp(32px,5vw,64px);align-items:start;margin-top:clamp(36px,5vw,60px)}
+.snap-info{min-width:0}
 .snap p{max-width:52ch;margin:0 0 16px}
-.segs{margin:0;padding:0;list-style:none;border-top:1px solid var(--ink)}
-.segs li{padding:20px 0;border-bottom:1px solid var(--rule)}
-.segs h3{font-size:1.2rem;font-weight:600;letter-spacing:.02em;margin-bottom:4px}
-.segs p{margin:0;color:var(--mute);font-size:1rem}
-.snap .fine{font:400 .95rem/1.5 var(--font);letter-spacing:.02em;color:var(--mute);margin:28px 0 0}
-.snap .fine + .fine{margin-top:6px}
-.edcard{margin-top:36px;padding-top:20px;border-top:1px solid var(--rule)}
-.edcard .lab{display:block;color:var(--mute);margin-bottom:8px}
-.edcard .t{display:block;font-size:1.25rem;font-weight:600;letter-spacing:.02em;line-height:1.3;color:var(--ink);text-decoration:none}
-.edcard .t:hover{color:var(--mint)}
-.edcard .more{display:inline-block;margin-top:10px;color:var(--mute);font-size:1rem}
-.edcard .more:hover{color:var(--ink)}
-@media (max-width:820px){.snap-grid{grid-template-columns:1fr}}
+.snap .snap-lede{font-size:1.2rem;line-height:1.5;color:var(--ink);margin:0 0 26px}
+.edcard{position:relative;background:var(--surface);border:1px solid #2c3236;padding:0 clamp(22px,3vw,36px) clamp(24px,3vw,34px);box-shadow:0 30px 60px -28px rgba(0,0,0,.75),0 6px 16px -8px rgba(0,0,0,.5)}
+.edcard .band{display:flex;height:8px;margin:0 calc(-1 * clamp(22px,3vw,36px)) clamp(22px,3vw,30px);width:auto}
+.edcard .band i{flex:1}
+.edcard .band i:nth-child(1){background:var(--k1)}.edcard .band i:nth-child(2){background:var(--k2)}.edcard .band i:nth-child(3){background:var(--k3)}.edcard .band i:nth-child(4){background:var(--k4)}.edcard .band i:nth-child(5){background:var(--k5)}.edcard .band i:nth-child(6){background:var(--k6)}.edcard .band i:nth-child(7){background:var(--k7)}.edcard .band i:nth-child(8){background:var(--k8)}
+.edcard h3{font:400 clamp(2rem,4.6vw,3.2rem)/1.05 "Russo One",var(--font);text-transform:uppercase;letter-spacing:.01em;margin:0 0 16px;color:#fff;text-wrap:balance}
+.snap .edcard .edsum{font-size:1.15rem;line-height:1.55;margin:0 0 14px;color:var(--ink);max-width:56ch}
+.snap .edcard .edmeta{font:600 .8rem var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--k6);margin:0 0 22px}
+.edact{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+.btn.cream{display:inline-flex;align-items:center;gap:10px;background:var(--k5);color:var(--slate);border-color:var(--k5)}
+.btn.cream svg{transition:transform .35s var(--ease)}
+.btn.cream:hover{background:#fff;border-color:#fff}
+.btn.cream:hover svg{transform:translateX(5px)}
+.edcard .more{position:relative;color:var(--ink);font-size:1rem;text-decoration:none;padding-bottom:3px;background:linear-gradient(var(--k6),var(--k6)) 0 100%/100% 1px no-repeat;transition:background-size .35s var(--ease),color .2s}
+.edcard .more:hover{color:var(--k6);background-size:0 1px;background-position:100% 100%}
+.snap-sub{margin-top:28px}
+.snap-sub .cta{margin:0 0 14px}
+.snap .free{max-width:52ch;margin:0;color:var(--ink)}
+.snap .free strong{color:var(--k6);font-weight:600}
+.snap .fine{font:400 .9rem/1.5 var(--font);letter-spacing:.02em;color:var(--mute);margin:22px 0 0}
+.snap-floor{position:absolute;left:50%;bottom:0;width:275px;height:var(--floorH);transform:translateX(-50%)}
+.snap-floor-svg{display:block;width:100%;height:100%}
+@media (max-width:820px){.snap-body{grid-template-columns:1fr}}
+/* Las franjas se dibujan con el scroll (ver script): sin entrada única, sin fundidos ni desenfoque */
+.snap .tb,.snap .fb{will-change:transform}
+.fb{transform-box:fill-box;transform-origin:50% 100%}
+
 </style>
 <section class="sec snap" id="snapshot">
+  {{SNAP_TOP}}
   <div class="wrap">
-    <div class="sec-head">
+    <header class="snap-head">
       <h2>XR Market Snapshot</h2>
-      <span class="lab"><span lang="en">Monthly · English and Spanish</span><span lang="es">Mensual · Inglés y español</span></span>
-    </div>
-    <div class="snap-grid">
-      <div>
-        <p lang="en">A monthly read of the XR market: what companies sold, shipped and spent, checked against primary sources. Segments are kept apart, because a glasses maker and a defense simulator do not share a market.</p>
-        <p lang="es">Una lectura mensual del mercado XR: qué vendieron, enviaron y gastaron las empresas, contrastado con fuentes primarias. Los segmentos van separados, porque un fabricante de anteojos y un simulador de defensa no comparten mercado.</p>
-        <div class="cta"><a class="btn li" href="#" data-link="newsletter"><span lang="en">Get it on LinkedIn</span><span lang="es">Recibirlo en LinkedIn</span></a></div>
-        <p class="fine" lang="en">Company analysis, not financial advice.</p>
-        <p class="fine" lang="es">Análisis de empresas, no asesoramiento financiero.</p>
-{{LATEST_SNAPSHOT}}
+      <p class="by">by XR Captures</p>
+    </header>
+    <div class="snap-body">
+      <div class="snap-info">
+        <p class="snap-lede" lang="en">A monthly read of the XR market: what companies sold, shipped and spent, checked against primary sources.</p>
+        <p class="snap-lede" lang="es">Una lectura mensual del mercado XR: qué vendieron, enviaron y gastaron las empresas, contrastado con fuentes primarias.</p>
+        <div class="snap-sub">
+          <div class="cta"><a class="btn li" href="#" data-link="newsletter"><span lang="en">Get it on LinkedIn</span><span lang="es">Recibirlo en LinkedIn</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+          <p class="free" lang="en"><strong>The full analysis is free to read.</strong> No paid PDF, no paywall.</p>
+          <p class="free" lang="es"><strong>El análisis completo se lee gratis.</strong> Sin PDF de pago ni muro.</p>
+        </div>
+        <p class="fine" lang="en">Monthly · English and Spanish. Company analysis, not financial advice.</p>
+        <p class="fine" lang="es">Mensual · Inglés y español. Análisis de empresas, no asesoramiento financiero.</p>
       </div>
-      <ul class="segs">
-        <li><h3><span lang="en">Consumer glasses and big tech</span><span lang="es">Anteojos de consumo y big tech</span></h3><p>Meta, Samsung, Snap, Apple</p></li>
-        <li><h3><span lang="en">Gaming headsets</span><span lang="es">Visores para juegos</span></h3><p>PlayStation, Steam Frame</p></li>
-        <li><h3><span lang="en">Enterprise, defense and simulation</span><span lang="es">Empresa, defensa y simulación</span></h3><p>Varjo</p></li>
-      </ul>
+{{LATEST_SNAPSHOT}}
     </div>
   </div>
+  <div class="snap-floor">{{SNAP_FLOOR}}</div>
 </section>
 
 <style>
-.build-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:40px 64px;align-items:start}
-.build-grid p{max-width:54ch;margin:0 0 16px}
-.profile{border:1px solid var(--rule);border-top:3px solid var(--butter);padding:24px;background:var(--surface)}
-.profile > .lab{color:var(--butter);display:block;margin-bottom:16px}
-.profile dl{margin:0;display:grid;gap:16px}
-.profile dt{font:600 1.1rem var(--font);letter-spacing:.02em}
-.profile dd{margin:2px 0 0;color:var(--mute);font-size:1rem;line-height:1.5}
-@media (max-width:820px){.build-grid{grid-template-columns:1fr}}
+.build-intro{margin-bottom:44px}
+.build-intro p{max-width:none;margin:0;font-size:clamp(1.1rem,1.9vw,1.4rem);line-height:1.5;text-wrap:pretty}
+.pf{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:36px 56px;align-items:center}
+.pf-media{min-width:0}
+.yt{position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;width:100%;aspect-ratio:16/9;padding:18px;border:1px solid var(--rule);background:#1b1b1b;color:var(--ink);cursor:pointer;overflow:hidden;font:600 .8rem var(--font);letter-spacing:.14em;text-transform:uppercase;text-align:left}
+.yt .credit{top:10px;bottom:auto}
+.yt .ytl{position:relative;z-index:1;max-width:calc(100% - 84px);background:rgba(14,14,14,.82);padding:9px 12px;border-radius:2px;line-height:1.35}
+.yt .play{position:absolute;right:16px;bottom:16px;z-index:1;width:60px;height:60px;border:2px solid var(--ink);border-radius:50%;background:rgba(14,14,14,.62);transition:border-color .2s,transform .2s}
+.yt .play:after{content:"";position:absolute;left:22px;top:16px;border-left:17px solid var(--ink);border-top:11px solid transparent;border-bottom:11px solid transparent}
+.yt:hover .play,.yt:focus-visible .play{border-color:var(--butter);transform:scale(1.06)}
+.yt:focus-visible{outline:2px solid var(--butter);outline-offset:3px}
+.mo .pf .photo{scale:1.08}
+.mo .pf.in .photo{scale:1}
+.mo .pf .pf-qa li{transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--qi,0)*110ms + 150ms)}
+.mo .pf:not(.in) .pf-qa li{opacity:0;transform:translateY(18px)}
+.pf-qa li:nth-child(2){--qi:1}.pf-qa li:nth-child(3){--qi:2}
+.pf-media iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+.pf-media .fine{margin:10px 0 0;font:400 .85rem/1.4 var(--font);color:var(--mute)}
+.pf-head .lab{display:block;color:var(--butter);margin-bottom:10px}
+.pf h3{font-size:clamp(2.1rem,5vw,3.4rem);font-weight:500;letter-spacing:.14em;text-transform:uppercase;line-height:1.05;margin:0 0 8px}
+.pf .pline{font-size:1.25rem;line-height:1.4;margin:0 0 18px;color:var(--ink)}
+.pf-qa{grid-column:1/-1;margin:8px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px 36px}
+.pf-qa li{border-top:1px solid var(--ink);padding-top:16px}
+.pf-qa h4{font:600 .8rem var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--butter);margin:0 0 8px}
+.pf-qa p{margin:0;font-size:1.15rem;line-height:1.45}
+.pf-more{grid-column:1/-1}
+.pf-more .src{margin:0 0 4px}
+.pf .more summary{color:var(--butter)}
+@media (min-width:900px){.pf .more dl{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px}}
+@media (max-width:820px){.pf{grid-template-columns:1fr}}
 </style>
 <section class="sec" id="builders">
   <div class="wrap">
     <div class="sec-head">
       <h2><span lang="en">Built in Latin America</span><span lang="es">Hecho en Latinoamérica</span></h2>
-      <span class="lab"><span lang="en">Whenever there is a story</span><span lang="es">Cuando hay una historia</span></span>
     </div>
-    <div class="build-grid">
-      <div>
-        <p lang="en">There is no yearly XR show here and few large companies. People are building anyway: studios, labs, teachers, solo developers. When one of them stands out, we profile them and ask the same three questions.</p>
-        <p lang="es">Aquí no hay una feria anual de XR ni muchas empresas grandes. Aun así hay gente construyendo: estudios, laboratorios, docentes, desarrolladores independientes. Cuando alguien se destaca, lo perfilamos y le hacemos las mismas tres preguntas.</p>
-        <div class="cta"><a class="btn" href="#" data-link="suggest"><span lang="en">Suggest someone</span><span lang="es">Sugerir a alguien</span></a></div>
-      </div>
-      <div class="profile">
-        <span class="lab"><span lang="en">The profile format</span><span lang="es">El formato del perfil</span></span>
-        <dl>
-          <div><dt><span lang="en">What they build</span><span lang="es">Qué construyen</span></dt><dd lang="en">The product or project, and where it sits on the reality ladder.</dd><dd lang="es">El producto o proyecto, y en qué escalón de la escalera está.</dd></div>
-          <div><dt><span lang="en">Who pays</span><span lang="es">Quién paga</span></dt><dd lang="en">Clients, grants, platforms or nobody yet.</dd><dd lang="es">Clientes, becas, plataformas o nadie todavía.</dd></div>
-          <div><dt><span lang="en">What is hard from here</span><span lang="es">Qué es difícil desde aquí</span></dt><dd lang="en">Hardware access, funding, audience, distance from the buyers.</dd><dd lang="es">Acceso a equipos, financiamiento, audiencia, distancia con los compradores.</dd></div>
-        </dl>
-      </div>
+    <div class="build-intro">
+      <p lang="en">There is no yearly XR show here and few large companies. People are building anyway: studios, labs, teachers, solo developers. When one of them stands out, we profile them and ask the same three questions.</p>
+      <p lang="es">Aquí no hay una feria anual de XR ni muchas empresas grandes. Aun así hay gente construyendo: estudios, laboratorios, docentes, desarrolladores independientes. Cuando alguien se destaca, lo perfilamos y le hacemos las mismas tres preguntas.</p>
     </div>
+    {{PROFILE}}
   </div>
 </section>
 
@@ -310,7 +397,7 @@ a[aria-disabled="true"]{opacity:.42;cursor:not-allowed}
     <ul class="rules">
       <li><h3><span lang="en">Sources, linked</span><span lang="es">Fuentes, con enlace</span></h3><p lang="en">Every claim links to where it came from. Primary documents come first.</p><p lang="es">Cada afirmación enlaza a su origen. Primero los documentos primarios.</p></li>
       <li><h3><span lang="en">A rung for every product</span><span lang="es">Un escalón por producto</span></h3><p lang="en">Product claims are placed on the reality ladder, from announced to paying customers.</p><p lang="es">Las afirmaciones sobre productos se ubican en la escalera de realidad, de anunciado a con clientes.</p></li>
-      <li><h3><span lang="en">Analysis, not advice</span><span lang="es">Análisis, no consejo</span></h3><p lang="en">We study companies and markets. We never tell anyone to buy or sell.</p><p lang="es">Estudiamos empresas y mercados. Nunca decimos que alguien compre o venda.</p></li>
+      <li><h3><span lang="en">Analysis, not advice</span><span lang="es">Análisis, no consejo</span></h3><p lang="en">The analysis is made with AI: today a service working as an agent, plus a skill of our own, built for this. It studies companies and markets. We never tell anyone to buy or sell.</p><p lang="es">El análisis se hace con IA: hoy un servicio que trabaja como agente, más una skill propia, de nuestra autoría, hecha para esto. Estudia empresas y mercados. Nunca decimos que alguien compre o venda.</p></li>
       <li><h3><span lang="en">Visible corrections</span><span lang="es">Correcciones visibles</span></h3><p lang="en">Fixes go at the top of the note, with the date.</p><p lang="es">Las correcciones van al inicio de la nota, con fecha.</p></li>
     </ul>
   </div>
@@ -327,7 +414,7 @@ footer .links{display:flex;gap:22px}
 </style>
 <footer>
   <div class="wrap">
-    <span class="brand"><img src="assets/logo.svg" alt=""><span lang="en">Independent, bilingual, from Latin America.</span><span lang="es">Independiente, bilingüe, desde Latinoamérica.</span></span>
+    <span class="brand"><img src="assets/logo.svg" alt=""><span>XR Captures 2027</span></span>
     <span class="links lab"><a href="#" data-link="linkedin">LinkedIn</a><a href="#" data-link="newsletter">Newsletter</a></span>
   </div>
 </footer>
@@ -363,6 +450,78 @@ footer .links{display:flex;gap:22px}
     });},{rootMargin:"-45% 0px -50% 0px"});
     Object.keys(map).forEach(function(id){io.observe(document.getElementById(id));});
   }
+})();
+</script>
+<script>
+document.addEventListener("click",function(e){
+  var b=e.target.closest&&e.target.closest(".yt");if(!b)return;
+  var f=document.createElement("iframe");
+  f.src="https://www.youtube-nocookie.com/embed/"+b.getAttribute("data-yt")+"?autoplay=1&rel=0";
+  f.title=b.textContent.trim();f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";
+  b.replaceWith(f);f.focus();
+});
+</script>
+<script>
+(function(){
+  var root=document.documentElement,still=/[?&]static\b/.test(location.search);
+  if(still)root.classList.remove("mo");
+  var els=[].slice.call(document.querySelectorAll("[data-reveal]"));
+  if(!("IntersectionObserver" in window)||still||!root.classList.contains("mo")){els.forEach(function(e){e.classList.add("in");});}
+  else{
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.18,rootMargin:"0px 0px -8% 0px"});
+    els.forEach(function(e){io.observe(e);});
+  }
+  /* las franjas de arriba miden lo mismo que el cuello del piso (que se escala con la pantalla) */
+  var snap=document.querySelector(".snap"),fl=document.querySelector(".snap-floor");
+  function sync(){if(!snap||!fl)return;snap.style.setProperty("--fs",1);}
+  sync();addEventListener("resize",sync);
+  /* Franjas del Snapshot: se dibujan con el scroll, en los dos sentidos.
+     Cada grupo reacciona apenas el borde de la sección que tiene cerca entra o empieza a irse; está al 100% con la sección a la vista.
+     Cada franja tiene su ritmo (w): las rápidas se completan enseguida, las lentas tardan más. */
+  var tbs=[].slice.call(document.querySelectorAll(".snap .tb")),fbs=[].slice.call(document.querySelectorAll(".snap .fb")),
+      topEl=document.querySelector(".snap-top"),
+      kt=[.16,.42,.24,.5,.2,.36,.3,.46],kf=[.44,.2,.5,.28,.18,.4,.24,.34],ft=false;
+  /* w = cuánto de la pantalla tarda cada franja en completarse: chico = rápida, grande = lenta */
+  function draw(){
+    ft=false;if(!snap||!root.classList.contains("mo"))return;
+    var r=snap.getBoundingClientRect(),vh=innerHeight,tt=r.top/vh,tb=r.bottom/vh,
+        out=Math.max(0,tb); /* se va por arriba: reacciona apenas el borde de abajo sube */
+    tbs.forEach(function(e,i){var w=kt[i%8],v=Math.max(0,Math.min(1,(1-tt)/w,out/w));e.style.transform="scaleY("+v.toFixed(3)+")";});
+    fbs.forEach(function(e,i){var w=kf[i%8],v=Math.max(0,Math.min(1,(1-tb)/w,out/w));e.style.transform="scaleY("+v.toFixed(3)+")";});
+  }
+  function qdraw(){if(!ft){ft=true;requestAnimationFrame(draw);}}
+  addEventListener("scroll",qdraw,{passive:true});addEventListener("resize",qdraw);draw();
+  /* progreso de lectura en el encabezado */
+  var bar=document.querySelector(".bar"),tick=false;
+  function prog(){tick=false;var m=document.documentElement.scrollHeight-innerHeight;bar.style.setProperty("--p",m>0?Math.min(1,scrollY/m):0);}
+  addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(prog);}},{passive:true});prog();
+})();
+</script>
+<script>
+(function(){
+  var t=document.querySelector(".car-track");if(!t)return;
+  var prog=document.querySelector(".car-prog");
+  var ctl=document.querySelector(".car-ctl"),p=document.querySelector("[data-car=prev]"),n=document.querySelector("[data-car=next]");
+  function step(){var c=t.querySelector(".note");return c?c.getBoundingClientRect().width+24:300;}
+  function upd(){
+    /* hay algo más para ver solo si la última tarjeta termina más allá del borde visible (el relleno de la derecha no cuenta) */
+    var last=t.querySelector(".note:last-child"),cr=t.getBoundingClientRect(),
+        end=last?last.getBoundingClientRect().right-cr.left+t.scrollLeft:0,
+        max=t.scrollWidth-t.clientWidth,more=end>t.clientWidth+4&&max>4;
+    t.style.overflowX=more?"auto":"hidden";if(!more)t.scrollLeft=0;
+    /* las flechas siempre se ven; si no hay nada más para mostrar quedan apagadas */
+    if(prog)prog.hidden=!more;
+    var st=t.scrollLeft<4,en=t.scrollLeft>=max-4;
+    p.disabled=st||!more;n.disabled=en||!more;
+    t.classList.toggle("is-start",st||!more);t.classList.toggle("is-end",en||!more);
+    if(prog)prog.style.setProperty("--cp",more?Math.max(.12,Math.min(1,(t.scrollLeft+t.clientWidth)/t.scrollWidth)):1);
+  }
+  p.addEventListener("click",function(){t.scrollBy({left:-step()});});
+  n.addEventListener("click",function(){t.scrollBy({left:step()});});
+  t.addEventListener("scroll",upd,{passive:true});
+  window.addEventListener("resize",upd);
+  window.addEventListener("load",upd);
+  upd();
 })();
 </script>
 </body>

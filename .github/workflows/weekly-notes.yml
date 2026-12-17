@@ -83,6 +83,9 @@ jobs:
             - Si no hay evidencia de que algo se venda, el escalón es 1 (Anunciado) o 2 (Demostrado).
             - Es análisis de empresas y mercado, jamás recomendación de comprar o vender.
             - Parafraseá. No copies texto de las fuentes.
+            - Las notas son noticias sueltas del mundo XR (un visor nuevo, una app, un lanzamiento), no análisis de
+              mercado. Nunca uses como fuente una página que muestre un resumen y cobre por la versión completa
+              (ver content/fuentes.json): buscá la fuente primaria o descartá la nota.
             - Español neutro (tuteo), igual que las notas existentes. Números según la skill.
 
             ADEMÁS

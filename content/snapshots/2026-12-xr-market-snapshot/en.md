@@ -21,23 +21,41 @@ Source: Snap newsroom, Dec 3, 2026 (Reported). Deposit and counts: VR.org, Nov 2
 ### 3) Steam Frame climbs in Steam's survey; Pico launches in China
 
 Valve's November hardware survey puts the Steam Frame at 8.76% of the VR headsets used on Steam, up from 5.49% in October (Valve revised October from 4.13%). The survey counts headsets on the PCs that answer. It is not a sales figure, and VR's overall share of Steam users fell to 1.58% from 1.75%. Separately, Pico launched its Space Pro in China on Dec 2 at 15,999 yuan for 256 GB, with no date for other countries. For Black Friday, Meta cut the Quest 3S to $296.99 and kept the Quest 3 at $599.99.
+
+:::viz paired
+# Steam Frame and VR in Valve's November survey
+@ prev=October | cur=November
+Steam Frame, share of VR headsets used on Steam | 5.49% | 8.76%
+VR, share of all Steam users | 1.75% | 1.58%
+:::
+
 Source: VR.org, Dec 3, 2026, reporting Valve's survey (Measured). Pico: VR.org, Dec 2, 2026. Quest prices: VR.org, Nov 27, 2026 (press reports).
 
 ### 4) Small XR hardware makers feel the squeeze
 
 Vuzix reported Q3 2026 revenue of $0.7M, down 38% from $1.2M a year earlier, a net loss of $8.4M and $9.2M in cash with no debt. It also said it received about $1.0M in new defense orders so far in Q4, and that its enterprise smart glasses sales fell partly because some models were discontinued at the end of 2025. Virtuix, which makes VR treadmills, warned of going-concern doubt in its latest filing, with $4.96M in cash at the end of September.
+
+:::viz paired
+# Vuzix revenue, Q3 2026
+@ prev=Q3 2025 | cur=Q3 2026
+Revenue | $1.2M | $0.7M
+:::
+
 Source: Vuzix 8-K, Nov 12, 2026 (Reported). Virtuix: VR.org, Nov 27, 2026 (press report of a company filing).
 
 ## The numbers
 
 ### Shipments (no new tracker data since September)
 
-- IDC, Q2 2026: shipments of XR headsets and glasses up 35.3% from a year earlier, after +130.2% in Q1. Mix: audio and camera glasses 70.3%, headsets 15.4%, glasses with display 14.3%. (Measured, Sept 16, 2026)
-- IDC brand share, Q2 2026: Meta 68.7%, RayNeo 3.6%, Alibaba 2.6%, XREAL 2.5%, Xiaomi 2.3%, others 20.4%. (Measured, Sept 16, 2026)
-- Counterpoint, Q2 2026: VR headset shipments down 18% from a year earlier and 16% from Q1. Meta had 54% of AR and VR shipments (58% in Q1 and 72% in Q2 2025). (Measured, via VR.org, Sept 11, 2026)
-- The two trackers count differently: IDC includes audio glasses in its totals and Counterpoint's Meta figure covers AR and VR, so their shares are not comparable.
-- Counterpoint, first half of 2026: AI glasses shipments up 263%. Meta had 94% of glasses without a display. Among glasses with a display: Rokid 41%, Meta 37%, Even Realities 11%, Alibaba 7%. (Measured, via 9to5Mac, Sept 21, 2026)
-- IDC projects unit growth of 26.3% in 2026 and 40.5% in 2027. (Projection, Sept 16, 2026)
+:::viz delta
+# Glasses grew while VR headsets shrank
+> The two trackers count differently: IDC includes audio glasses in its totals and Counterpoint's Meta figure covers AR and VR, so their shares are not comparable.
+AI glasses shipments, first half of 2026 (Counterpoint) | +263%
+All XR headsets and glasses, Q1 2026, vs a year earlier (IDC) | +130.2%
+All XR headsets and glasses, Q2 2026, vs a year earlier (IDC) | +35.3%
+VR headsets, Q2 2026, vs a year earlier (Counterpoint) | −18%
+VR headsets, Q2 2026, vs Q1 (Counterpoint) | −16%
+:::
 
 :::bars max=80
 # Audio and camera glasses were 70% of XR shipments in Q2 2026
@@ -58,28 +76,110 @@ Xiaomi | 2.3%
 Others | 20.4%
 :::
 
+:::viz line max=80
+# Meta's share of AR and VR shipments (Counterpoint)
+> Source: Counterpoint, via VR.org, Sept 11, 2026. Label: Measured (tracker).
+Q2 2025 | 72%
+Q1 2026 | 58%
+Q2 2026 | 54%
+:::
+
+:::viz bars max=50
+# Glasses with a display: share of shipments, first half of 2026 (Counterpoint)
+> Source: Counterpoint, via 9to5Mac, Sept 21, 2026. Label: Measured (tracker). Meta had 94% of glasses without a display.
+Rokid | 41% | hl
+Meta | 37%
+Even Realities | 11%
+Alibaba | 7%
+:::
+
+:::viz bars max=50
+# IDC projects unit growth in 2026 and 2027
+> Source: IDC, Sept 16, 2026. Label: Projection (not a measurement).
+2026 | 26.3% | hl proj
+2027 | 40.5% | hl proj
+:::
+
+:::fold Show the full text
+- IDC, Q2 2026: shipments of XR headsets and glasses up 35.3% from a year earlier, after +130.2% in Q1. Mix: audio and camera glasses 70.3%, headsets 15.4%, glasses with display 14.3%. (Measured, Sept 16, 2026)
+- IDC brand share, Q2 2026: Meta 68.7%, RayNeo 3.6%, Alibaba 2.6%, XREAL 2.5%, Xiaomi 2.3%, others 20.4%. (Measured, Sept 16, 2026)
+- Counterpoint, Q2 2026: VR headset shipments down 18% from a year earlier and 16% from Q1. Meta had 54% of AR and VR shipments (58% in Q1 and 72% in Q2 2025). (Measured, via VR.org, Sept 11, 2026)
+- The two trackers count differently: IDC includes audio glasses in its totals and Counterpoint's Meta figure covers AR and VR, so their shares are not comparable.
+- Counterpoint, first half of 2026: AI glasses shipments up 263%. Meta had 94% of glasses without a display. Among glasses with a display: Rokid 41%, Meta 37%, Even Realities 11%, Alibaba 7%. (Measured, via 9to5Mac, Sept 21, 2026)
+- IDC projects unit growth of 26.3% in 2026 and 40.5% in 2027. (Projection, Sept 16, 2026)
+:::
+
 ### Company results (nothing new in November; latest reports)
 
+:::viz paired
+# Meta Reality Labs, Q3 2026 vs a year earlier
+> Source: Meta, Oct 21, 2026. Label: Reported.
+@ prev=Q3 2025 | cur=Q3 2026
+Revenue | $470M | $443M
+Operating loss (about) | $4.43B | $4.13B
+:::
+
+:::viz range max=20
+# Reality Labs losses that Meta expects
+> Source: Meta, Oct 21, 2026. Label: Reported (company expectation).
+2026 | 18 | 19 | $18B to $19B
+2027 | 15 | 15 | about $15B
+:::
+
+:::viz delta
+# EssilorLuxottica, Q3 2026: growth
+> Source: EssilorLuxottica, as cited by Vision Monday, Oct 21, 2026. Label: Reported. Group revenue: €7,486M.
+Wearables | +20%
+Group revenue, excluding currency effects | +7.2%
+:::
+
+:::fold Show the full text
 - Meta Reality Labs (Meta's XR division), Q3 2026: revenue $443M versus $470M a year earlier; operating loss about $4.13B versus $4.43B. Meta expects Reality Labs losses of $18B to $19B in 2026 and about $15B in 2027. Meta said Quest sales fell, partly offset by more AI glasses sales. (Reported, Oct 21, 2026)
 - EssilorLuxottica (Ray-Ban Meta maker): wearables up 20% in Q3 2026; group revenue of €7,486M, up 7.2% excluding currency effects. (Reported by the company, as cited by Vision Monday, Oct 21, 2026)
+:::
+
 - Snap: the Nov 4 results release gave no Specs date, price or spending. Specs now ship (see above). (Reported, Nov 4, 2026)
 - Unity: the Nov 5 results release does not mention headsets or Android XR. (Reported, Nov 5, 2026)
-
-### Who buys, who makes, what for
-
-- Who buys (Counterpoint, first half of 2026): glasses without a display: North America 50%, Western Europe 28%, Latin America 3.8%. Glasses with a display: China 45%, North America 41%. (Measured, via 9to5Mac, Sept 21, 2026)
-- Who makes: no new data this month.
-- What for: consumer products lead. Audio and camera glasses were 70.3% of Q2 shipments (IDC). Counterpoint calls enterprise VR demand "resilient" but gives no unit numbers, so enterprise adoption claims stay unverified.
 
 ### Stocks (price and technical description, last data Dec 4, 2026)
 
 For most of these companies XR is a small part of the business.
+
+:::viz stocks
+# November change and where the price stands
+> Source: Alpha Vantage (data to Dec 4, 2026); StatMuse for AAPL. Label: Measured.
+@ month=November change | close=Dec 4 close | ma50=50-day average | ma200=200-day average | rsi=RSI (14) | cur=$
+META | Meta | var=+3.0% ($614.99 to $633.47) | close=625.70 | ma50=661.66 | ma200=626.58 | rsi=49.0 | desc=The price sits about at its 200-day average and 5.4% below its 50-day average.
+SNAP | Snap | var=+0.2% ($5.34 to $5.35) | close=5.37 | ma50=5.63 | ma200=5.32 | rsi=49.2 | ev=The day after its Nov 4 results the stock closed 14.0% lower ($5.92 to $5.09).
+U | Unity | var=+36.1% ($37.70 to $51.32) | close=50.02 | ma50=45.37 | ma200=33.79 | rsi=54.8 | desc=The price is above both averages.
+QCOM | Qualcomm | var=+3.6% ($164.79 to $170.73) | close=161.97 | ma50=173.59 | ma200=170.02 | rsi=44.9 | desc=The price is below both averages.
+AAPL | Apple | var=+2.8% ($344.37 to $354.00) | close=345.87 | note=No averages available (StatMuse public quote page).
+~ MSFT, GOOGL, SONY | no reliable closing data this month.
+:::
+
+:::fold Show the full text
 - **META**: November change +3.0% ($614.99 to $633.47). Dec 4 close $625.70. 50-day average $661.66, 200-day average $626.58, RSI 49.0. The price sits about at its 200-day average and 5.4% below its 50-day average. (Measured, Alpha Vantage)
 - **SNAP**: November change +0.2% ($5.34 to $5.35). Dec 4 close $5.37. 50-day average $5.63, 200-day average $5.32, RSI 49.2. The day after its Nov 4 results the stock closed 14.0% lower ($5.92 to $5.09). (Measured, Alpha Vantage)
 - **U (Unity)**: November change +36.1% ($37.70 to $51.32). Dec 4 close $50.02. 50-day average $45.37, 200-day average $33.79, RSI 54.8. The price is above both averages. (Measured, Alpha Vantage)
 - **QCOM (Qualcomm)**: November change +3.6% ($164.79 to $170.73). Dec 4 close $161.97. 50-day average $173.59, 200-day average $170.02, RSI 44.9. The price is below both averages. (Measured, Alpha Vantage)
 - **AAPL (Apple)**: November change +2.8% ($344.37 to $354.00). Dec 4 close $345.87. (Measured, StatMuse public quote page; no averages available)
 - **MSFT, GOOGL, SONY**: no reliable closing data this month.
+:::
+
+## Who buys, who makes, what for
+
+:::img astronaut-1 left
+:::
+
+- **Who buys (Counterpoint, first half of 2026)**: glasses without a display: North America 50%, Western Europe 28%, Latin America 3.8%. Glasses with a display: China 45%, North America 41%. (Measured, via 9to5Mac, Sept 21, 2026)
+
+:::viz chips
+Glasses without a display | North America 50% | Western Europe 28% | !Latin America 3.8%
+Glasses with a display | China 45% | North America 41%
+:::
+
+- **Who makes**: no new data this month.
+- **What for**: consumer products lead. Audio and camera glasses were 70.3% of Q2 shipments (IDC). Counterpoint calls enterprise VR demand "resilient" but gives no unit numbers, so enterprise adoption claims stay unverified.
 
 ## XR Captures' take (opinion)
 

@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-14",
+  "name": "Navian",
+  "place": {
+    "en": "Buenos Aires, Argentina",
+    "es": "Buenos Aires, Argentina"
+  },
+  "line": {
+    "en": "An augmented-reality “GPS” for neurosurgeons.",
+    "es": "Un “GPS” de realidad aumentada para neurocirujanos."
+  },
+  "rung": 2,
+  "build": {
+    "en": "A platform that takes a patient’s MRI or CT scan, rebuilds the brain, veins or a tumor in 3D, and projects it over the patient’s head during surgery through an off-the-shelf headset: Meta Quest, Apple Vision Pro or HoloLens. It has been used in 21 neurosurgeries at Fleni. The accuracy figures (about 1 mm of overlay error, over 90% agreement with a manual reconstruction) come from its CEO, and the article cites no independent measurement.",
+    "es": "Una plataforma que toma la resonancia o la tomografía de un paciente, reconstruye en 3D el cerebro, las venas o un tumor y lo proyecta sobre la cabeza durante la operación con un visor comercial: Meta Quest, Apple Vision Pro o HoloLens. Se usó en 21 neurocirugías en Fleni. Las cifras de precisión (error de alrededor de 1 mm, más de 90 % de coincidencia con una reconstrucción manual) las da su CEO, y la nota no cita una medición independiente."
+  },
+  "pays": {
+    "en": "Nobody yet: it does not bill. The plan is to leave the headset at the hospital with no setup fee and charge per surgery, against the roughly $500,000 a traditional neuronavigator costs, according to its CEO. Between December and January it plans a paid web planning tool, about $100 for the full plan. The pre-seed round targets $500,000 and has raised $150,000, with the Picante fund as lead investor ($120,000).",
+    "es": "Nadie todavía: no factura. El plan es dejar el visor en el hospital sin costo de implementación y cobrar por cirugía, frente a los cerca de US$500.000 que cuesta un neuronavegador tradicional, según su CEO. Entre diciembre y enero lanzaría una herramienta web de planificación paga, de unos US$100 el plan completo. La ronda pre-seed busca US$500.000 y ya reunió US$150.000, con el fondo Picante como inversor principal (US$120.000)."
+  },
+  "hard": {
+    "en": "Regulation and money. Before selling it needs approval from ANMAT, Argentina’s regulator: a second clinical trial at Fleni between January and June 2027 (at least 20 surgeries), a filing planned for June and approval targeted for the third quarter. First sales would come between late 2027 and early 2028, with the FDA after that. Argentina has few medtech-focused funds, and the ones it has struggle with those timelines.",
+    "es": "Regulación y plata. Antes de vender necesita la aprobación de la ANMAT: un segundo ensayo clínico en Fleni entre enero y junio de 2027 (al menos 20 cirugías), presentación prevista para junio y aprobación buscada en el tercer trimestre. Las primeras ventas serían entre fines de 2027 y principios de 2028, y la FDA vendría después. En Argentina hay pocos fondos de tecnología médica, y a los que existen les cuesta entender esos tiempos."
+  },
+  "sources": [
+    {
+      "url": "https://www.forbesargentina.com/innovacion/estos-tres-argentinos-26-anos-crearon-gps-neurocirujanos-quieren-llevarlo-quirofanos-todo-pais-n104536",
+      "label": {
+        "en": "Forbes Argentina, interview with the CEO (Dec 14, 2026)",
+        "es": "Forbes Argentina, entrevista al CEO (14/12/2026)"
+      }
+    }
+  ],
+  "video": {
+    "id": "ENbOWdlyaMY",
+    "credit": {
+      "en": "Video by Forbes Argentina",
+      "es": "Video de Forbes Argentina"
+    },
+    "play": {
+      "en": "Watch the Forbes Argentina video",
+      "es": "Ver el video de Forbes Argentina"
+    }
+  },
+  "brief": {
+    "build": {
+      "en": "Shows the brain and tumor in 3D over the patient, through an off-the-shelf headset. Used in 21 surgeries so far.",
+      "es": "Muestra el cerebro y el tumor en 3D sobre el paciente, con un visor comercial. Ya se usó en 21 cirugías."
+    },
+    "pays": {
+      "en": "Nobody yet: it has no revenue. It plans to charge per surgery.",
+      "es": "Nadie todavía: no factura. Piensa cobrar por cirugía."
+    },
+    "hard": {
+      "en": "It needs ANMAT approval before selling, targeted for 2027.",
+      "es": "Necesita la aprobación de la ANMAT antes de vender, buscada para 2027."
+    }
+  },
+  "image": {
+    "src": "https://statics.forbesargentina.com/2026/12/crop/6b1d29eba79c7__980x549.webp",
+    "pos": "50% 40%",
+    "credit": {
+      "en": "Image via Forbes Argentina",
+      "es": "Imagen vía Forbes Argentina"
+    }
+  }
+}
