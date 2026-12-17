@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-17",
+  "rung": 3,
+  "title": {
+    "en": "Smart glasses grow fast while VR headsets shrink",
+    "es": "Los anteojos inteligentes crecen mientras los visores de VR se achican"
+  },
+  "happened": {
+    "en": "One market tracker reports smart-glasses shipments up 212% year over year in the first half of 2026, while VR headset shipments fell 17% after a 28% drop across 2025.",
+    "es": "Un rastreador de mercado informa que los envíos de anteojos inteligentes subieron 212 % interanual en el primer semestre de 2026, mientras los de visores de VR cayeron 17 % tras bajar 28 % durante 2025."
+  },
+  "sells": {
+    "en": "The unit growth is in glasses. Headsets still sell, on a shrinking base.",
+    "es": "El crecimiento de unidades está en los anteojos. Los visores siguen vendiéndose, sobre una base cada vez más chica."
+  },
+  "means": {
+    "en": "If you plan a career or a product in XR, test the idea against glasses and phones, not only headsets.",
+    "es": "Si planeas una carrera o un producto en XR, pon a prueba la idea también con anteojos y celulares, no solo con visores."
+  },
+  "sources": [
+    {
+      "url": "https://newmarketpitch.com/blogs/news/xr-is-growing",
+      "label": {
+        "en": "New Market Pitch, “Is the XR Market growing now?”",
+        "es": "New Market Pitch, “Is the XR Market growing now?”"
+      }
+    }
+  ]
+}
