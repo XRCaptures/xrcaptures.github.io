@@ -77,6 +77,11 @@ function renderNote(n) {
 const site = JSON.parse(read("site.json"));
 const links = JSON.parse(read("LINKS.json"));
 const notes = loadNotes();
+const astronauts = readdirSync(join(ROOT, "assets/astronauts"))
+  .filter((f) => f.endsWith(".webp"))
+  .sort()
+  .map((f) => `assets/astronauts/${f}`);
+if (!astronauts.length) throw new Error("No hay imágenes en assets/astronauts/");
 
 const vars = {
   SITE_URL: site.url.replace(/\/$/, ""),
@@ -84,6 +89,8 @@ const vars = {
   DESC_EN: esc(site.description.en),
   DESC_ES: esc(site.description.es),
   LINKS_JSON: JSON.stringify(links).replace(/</g, "\\u003c"),
+  ASTRONAUTS_JSON: JSON.stringify(astronauts),
+  ASTRONAUT_FALLBACK: astronauts[0],
   NOTES: notes.map(renderNote).join("\n\n"),
 };
 

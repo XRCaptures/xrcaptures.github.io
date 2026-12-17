@@ -120,7 +120,19 @@ h1,h2,h3{font-family:var(--font);text-wrap:balance;margin:0}
           <a class="btn" href="#" data-link="newsletter"><span lang="en">Subscribe</span><span lang="es">Suscribirme</span></a>
         </div>
       </div>
-      <img class="astro" src="assets/astronaut.webp" width="660" height="665" alt="">
+      <img class="astro" id="astro" width="900" height="900" alt="">
+      <script>
+      (function(){
+        var list=["assets/astronauts/astronaut-1.webp","assets/astronauts/astronaut-2.webp","assets/astronauts/astronaut-3.webp","assets/astronauts/astronaut-4.webp","assets/astronauts/astronaut-5.webp"],i=0;
+        try{
+          i=Math.floor(Math.random()*list.length);
+          if(list.length>1&&String(i)===localStorage.getItem("xrc-astro")){i=(i+1+Math.floor(Math.random()*(list.length-1)))%list.length;}
+          localStorage.setItem("xrc-astro",i);
+        }catch(e){}
+        document.getElementById("astro").src=list[i];
+      })();
+      </script>
+      <noscript><img class="astro" src="assets/astronauts/astronaut-1.webp" width="900" height="900" alt=""></noscript>
     </div>
 
     <div class="ladder" role="list" aria-label="Reality ladder">
