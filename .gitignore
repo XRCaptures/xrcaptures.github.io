@@ -20,3 +20,6 @@ Thumbs.db
 # Borradores del workflow
 pr-body.md
 pr-final.md
+
+# Skill editorial: PRIVADA, nunca al repo (el workflow la toma del secret XR_SKILL)
+.claude/skills/

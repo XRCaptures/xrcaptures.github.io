@@ -35,6 +35,17 @@ jobs:
           echo "TODAY=$(date -u +%F)" >> "$GITHUB_ENV"
           echo "DAYS=${{ github.event.inputs.days || '7' }}" >> "$GITHUB_ENV"
 
+      # La skill editorial es privada: vive en el secret XR_SKILL, no en el repo.
+      - name: Cargar la skill privada
+        env:
+          XR_SKILL: ${{ secrets.XR_SKILL }}
+        run: |
+          if [ -z "$XR_SKILL" ]; then
+            echo "::error::Falta el secret XR_SKILL (contenido de SKILL.md)."; exit 1
+          fi
+          mkdir -p .claude/skills/xr-market-analysis
+          printf '%s\n' "$XR_SKILL" > .claude/skills/xr-market-analysis/SKILL.md
+
       - name: Claude redacta las notas
         uses: anthropics/claude-code-action@v1
         with:

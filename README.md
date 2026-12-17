@@ -40,11 +40,14 @@ Para usar un dominio propio: cambiar `url` en `site.json`, agregar un archivo `C
 ## Redactor semanal (GitHub Actions)
 
 `.github/workflows/weekly-notes.yml` corre **solo a mano** (Actions -> "Notas semanales" -> Run workflow).
-Claude (con la skill `.claude/skills/xr-market-analysis`) busca noticias XR, escribe hasta 5 notas en
+Claude (con la skill privada `xr-market-analysis`, que NO está en el repo) busca noticias XR, escribe hasta 5 notas en
 `content/notes/` y el workflow abre un **pull request** con las notas y un borrador de LinkedIn.
 Nada se publica hasta mergear. Si no hay notas verificables, no abre PR.
 
 Requisitos (una sola vez):
+0. Secret `XR_SKILL` con el contenido de la skill (el workflow la escribe en el runner al correr).
+   `gh secret set XR_SKILL -R XRCaptures/xrcaptures.github.io < .claude/skills/xr-market-analysis/SKILL.md`
+   Si cambiás la skill, volvé a correr ese comando. `.claude/skills/` está en .gitignore a propósito.
 1. Secret `CLAUDE_CODE_OAUTH_TOKEN` (de `claude setup-token`, usa el cupo de la suscripción)
    o `ANTHROPIC_API_KEY` (descomentar la línea en el workflow). Settings -> Secrets and variables -> Actions.
 2. Settings -> Actions -> General -> Workflow permissions: activar
